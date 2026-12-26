@@ -33,7 +33,8 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Layered multi-puff cloud formations at varied heights, plus distant AI aircraft
 - Guided training sortie: take off, climb above 2,500 feet, reach the navigation beacon, then return and land on the runway
 - Landing assist reports runway alignment and gear state; touchdown checks runway bounds, landing gear, speed and descent rate, with wheel braking for rollout
-- Pre-flight sortie selection: guided training with staged objectives or unrestricted free flight
+- Pre-flight sortie selection: guided landing training, unrestricted free flight or an airborne combat sortie
+- Hostile aircraft patrol the range and manoeuvre to pursue the player during combat; destroy all three to complete the intercept objective
 - HUD, navigation distance, heading, and pause/restart flow
 - Tactical radar showing the navigation beacon and nearby aircraft relative to the player's heading
 - Playable cannon prototype with 240 rounds, hit detection, target health, destruction effects and kill counter
