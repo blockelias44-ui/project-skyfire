@@ -14,7 +14,7 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 ## Controls
 - W / S: pitch
 - A / D: roll
-- Q / E: yaw
+- Q / E: yaw (banking also contributes to turning)
 - Left Shift / Right Shift: increase throttle
 - Left Ctrl / Right Ctrl: decrease throttle
 - C: switch cockpit / chase camera
@@ -24,9 +24,10 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 ## Current prototype
 - Procedural F-16-inspired aircraft model
 - Chase and cockpit camera modes
-- Assisted flight dynamics, throttle, pitch, roll, yaw and altitude
+- Throttle-driven acceleration and assisted aerodynamic handling
+- Ground takeoff conditions, banking turns and low-speed stall warning
 - Runway, ocean, islands, clouds and distant AI aircraft
-- Takeoff and climb objectives
-- HUD and pause/restart flow
+- Three-stage sortie: take off, climb above 2,500 feet, reach the navigation beacon
+- HUD, navigation distance, heading and pause/restart flow
 
-This is an early playable prototype, not a finished realistic flight simulator. Flight characteristics are intentionally assisted and arcade-accessible.
+This is an early playable prototype, not a finished realistic flight simulator. Flight characteristics are still simplified and assisted.
