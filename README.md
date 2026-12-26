@@ -1,6 +1,6 @@
 # PROJECT SKYFIRE
 
-A browser-based 3D fighter flight simulator prototype.
+A browser-based 3D fighter flight combat prototype built with Three.js 0.188.0.
 
 ## Run locally
 This project uses Three.js from a CDN. Serve the folder over HTTP rather than opening `index.html` directly.
@@ -19,6 +19,7 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Left Ctrl / Right Ctrl: decrease throttle
 - C: switch cockpit / chase camera
 - G: landing gear toggle
+- Space or left mouse button: fire cannon
 - P or Escape: pause
 
 ## Current prototype
@@ -32,5 +33,6 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Pre-flight sortie selection: guided training with staged objectives or unrestricted free flight
 - HUD, navigation distance, heading, and pause/restart flow
 - Tactical radar showing the navigation beacon and nearby aircraft relative to the player's heading
+- Playable cannon prototype with 240 rounds, hit detection, target health, destruction effects and kill counter
 
-This is an early playable prototype, not a finished realistic flight simulator. Flight characteristics are still simplified and assisted.
+This is an early single-player prototype, not a finished realistic flight simulator or multiplayer game. Flight characteristics are simplified and assisted. Combat currently uses a basic forward-firing cannon against three target aircraft; missiles, countermeasures, damage to the player's aircraft, multiplayer networking and the four selectable jet classes are future milestones.
