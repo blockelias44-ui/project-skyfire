@@ -28,6 +28,7 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Ground takeoff conditions, banking turns and low-speed stall warning
 - Runway, ocean, islands, clouds and distant AI aircraft
 - Three-stage sortie: take off, climb above 2,500 feet, reach the navigation beacon
-- HUD, navigation distance, heading and pause/restart flow
+- HUD, navigation distance, heading, and pause/restart flow
+- Tactical radar showing the navigation beacon and nearby aircraft relative to the player's heading
 
 This is an early playable prototype, not a finished realistic flight simulator. Flight characteristics are still simplified and assisted.
