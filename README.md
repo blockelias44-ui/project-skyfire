@@ -29,7 +29,7 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Chase and cockpit camera modes
 - Throttle-driven acceleration, speed-dependent pitch/roll authority, coordinated banking turns and visible animated aileron/elevator/rudder surfaces
 - Ground takeoff conditions, banking turns and low-speed stall warning
-- Runway and ocean training range with procedurally generated, color-banded mountainous islands
+- Runway and ocean training range with procedural mountainous islands, marked runway edges and thresholds, approach lights, hangars and an air traffic control tower
 - Layered multi-puff cloud formations at varied heights, plus distant AI aircraft
 - Guided training sortie: take off, climb above 2,500 feet, reach the navigation beacon, then return and land on the runway
 - Landing assist reports runway alignment and gear state; touchdown checks runway bounds, landing gear, speed and descent rate, with wheel braking for rollout
