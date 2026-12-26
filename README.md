@@ -27,7 +27,7 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Procedural F-16-inspired aircraft model
 - Chase and cockpit camera modes with a live cockpit instrument panel (airspeed, altitude, heading, vertical speed, throttle and landing gear)
 - Chase and cockpit camera modes
-- Throttle-driven acceleration and assisted aerodynamic handling
+- Throttle-driven acceleration, speed-dependent pitch/roll authority, coordinated banking turns and visible animated aileron/elevator/rudder surfaces
 - Ground takeoff conditions, banking turns and low-speed stall warning
 - Runway and ocean training range with procedurally generated, color-banded mountainous islands
 - Layered multi-puff cloud formations at varied heights, plus distant AI aircraft
