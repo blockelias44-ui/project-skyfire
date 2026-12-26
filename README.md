@@ -26,7 +26,8 @@ Or deploy the folder to Netlify as a static site. The entry point is `index.html
 - Chase and cockpit camera modes
 - Throttle-driven acceleration and assisted aerodynamic handling
 - Ground takeoff conditions, banking turns and low-speed stall warning
-- Runway, ocean, islands, clouds and distant AI aircraft
+- Runway and ocean training range with procedurally generated, color-banded mountainous islands
+- Layered multi-puff cloud formations at varied heights, plus distant AI aircraft
 - Three-stage sortie: take off, climb above 2,500 feet, reach the navigation beacon
 - HUD, navigation distance, heading, and pause/restart flow
 - Tactical radar showing the navigation beacon and nearby aircraft relative to the player's heading
